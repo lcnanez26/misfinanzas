@@ -1,0 +1,24 @@
+MIS FINANZAS - aplicación independiente (funciona sin internet, sin cuenta y sin Claude)
+
+CONTENIDO
+  index.html            la aplicación
+  jspdf.umd.min.js      generador de PDF (incluido, no necesita internet)
+  manifest.webmanifest, sw.js, icons/   permiten instalarla como app y usarla sin conexión
+
+OPCIÓN A - Solo en el computador (más simple)
+  1. Descomprime la carpeta.
+  2. Doble clic en index.html. Se abre en tu navegador. Listo.
+  (En este modo no se puede "instalar" como app, pero funciona igual.)
+
+OPCIÓN B - En PC y Android como app instalada (recomendada)
+  Hay que subir la carpeta a un hosting gratuito de páginas estáticas (una sola vez):
+  Netlify (arrastrar la carpeta), Cloudflare Pages o GitHub Pages.
+  Te dan un enlace https://... y desde ahí:
+   - Windows: abre el enlace en Chrome o Edge -> ícono "Instalar" en la barra de direcciones -> Instalar.
+   - Android: abre el enlace en Chrome -> menú ⋮ -> "Instalar app" / "Agregar a la pantalla de inicio".
+
+IMPORTANTE SOBRE TUS DATOS
+  - Los datos se guardan en el navegador de cada dispositivo (no se sincronizan solos).
+  - Descarga una copia con el botón de Ajustes con frecuencia.
+  - Para pasar datos de un dispositivo a otro: Ajustes -> "Descargar copia en un archivo" y, en el otro,
+    Ajustes -> Importar -> elegir el archivo -> Importar.
